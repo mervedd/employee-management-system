@@ -1,0 +1,21 @@
+# Backend
+target/
+*.class
+*.log
+
+# Frontend
+node_modules/
+dist/
+
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE / işletim sistemi
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
